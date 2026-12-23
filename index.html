@@ -147,7 +147,8 @@ tbody strong { color: #305b84; }
 .copy-status { margin-top: 7px; color: var(--accent); font-size: .86rem; }
 .copy-status:empty { display: none; }
 footer { padding-block: 19px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
-footer .container { display: flex; justify-content: space-between; gap: 12px; }
+footer .container { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.page-views { height: 20px; width: auto; }
 
 @media (max-width: 920px) {
   .container { width: calc(100% - 48px); }
@@ -414,7 +415,13 @@ body.vscode-body #code-csp-warning { display: none !important; }
     </div>
   </main>
 
-  <footer><div class="container"><span>LatentTrack · CloudRobo Team</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer>
+    <div class="container">
+      <span>LatentTrack · CloudRobo Team</span>
+      <img class="page-views" src="https://hits.sh/tangyuan96.github.io/LatentTrack_project_page.svg?view=total&amp;label=Page%20views&amp;color=305b84&amp;labelColor=4f6c82" alt="Page views" height="20" referrerpolicy="no-referrer">
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
 
   <dialog class="figure-dialog" aria-label="Enlarged figure">
     <form method="dialog"><button type="submit">Close</button></form>
