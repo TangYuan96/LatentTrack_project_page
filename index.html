@@ -61,12 +61,8 @@ h1 span { color: var(--accent); }
 .button-secondary { color: var(--ink); border-color: var(--line); }
 .button-secondary:hover { background: #e8eef3; }
 
-.highlights { display: grid; grid-template-columns: repeat(3, 1fr); padding: 24px 0 25px; border-bottom: 1px solid var(--line); }
-.highlights div { padding-left: 26px; border-left: 1px solid var(--line); }
-.highlights div:first-child { padding-left: 0; border-left: 0; }
-.highlights dt, .benchmark-counts dt { font: 400 clamp(1.9rem, 3.6vw, 3.1rem)/1.1 var(--serif); letter-spacing: -.045em; }
-.highlights dt span { font-size: .65em; margin-left: 2px; }
-.highlights dd, .benchmark-counts dd { margin: 6px 0 0; color: var(--muted); font-size: .86rem; }
+.benchmark-counts dt { font: 400 clamp(1.9rem, 3.6vw, 3.1rem)/1.1 var(--serif); letter-spacing: -.045em; }
+.benchmark-counts dd { margin: 6px 0 0; color: var(--muted); font-size: .86rem; }
 main > .container > section { padding-block: 61px; border-bottom: 1px solid var(--line); }
 main > .container > section:last-child { border-bottom: 0; }
 h2 { margin: 0 0 20px; padding-left: 15px; border-left: 4px solid var(--accent); color: var(--dark); font: 750 clamp(1.85rem, 3.6vw, 2.75rem)/1.18 var(--sans); letter-spacing: -.035em; }
@@ -161,8 +157,6 @@ footer .container { display: flex; justify-content: space-between; gap: 12px; }
   .benchmark-layout { grid-template-columns: 1fr; gap: 23px; }
   .header-content { align-items: flex-start; flex-direction: column; gap: 7px; padding-block: 11px; }
   nav { gap: 5px 17px; }
-  .highlights div { padding-left: 12px; }
-  .highlights dd { font-size: .76rem; line-height: 1.4; }
   .roles, .timeline { grid-template-columns: repeat(2, 1fr); }
   .training { grid-template-columns: 1fr; gap: 16px; }
   .container { width: calc(100% - 32px); }
@@ -216,12 +210,6 @@ body.vscode-body #code-csp-warning { display: none !important; }
     </section>
 
     <div class="container">
-      <dl class="highlights" aria-label="Project highlights">
-        <div><dt>0.8B / 2B</dt><dd>Qwen3.5 backbone sizes</dd></div>
-        <div><dt>88.5<span>%</span></dt><dd>Indoor distracted tracking rate · 2B</dd></div>
-        <div><dt>71.5<span>%</span></dt><dd>Outdoor distracted tracking success · 2B</dd></div>
-      </dl>
-
       <section id="overview" aria-labelledby="overview-title">
         <h2 id="overview-title">Overview</h2>
         <figure class="paper-figure">
